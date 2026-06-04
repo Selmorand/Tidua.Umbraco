@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Tidua.Umbraco</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Interon</Authors>
+    <Company>Interon</Company>
+    <Product>Tidua</Product>
+    <Description>Delivery-only Umbraco / ASP.NET Core plugin for Tidua AI-readiness auditor. Injects approved JSON-LD blocks and meta tags into HTML responses via response middleware. Audits run in the Tidua dashboard — this package only delivers the fixes you approved there.</Description>
+    <PackageProjectUrl>https://tidua.report</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Selmorand/Tidua.Umbraco</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>umbraco;tidua;ai;seo;structured-data;json-ld;ai-search;schema</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
